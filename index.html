@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BudgetConnect</title>
+<style>
+  body{font-family:Segoe UI,Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 24px;color:#1b2430;line-height:1.6}
+  header{border-bottom:4px solid #1F3A5F;padding-bottom:8px;margin-bottom:24px}
+  h1{color:#1F3A5F;margin:0;font-size:30px}
+  h2{color:#1F3A5F;font-size:20px;margin-top:32px}
+  .tag{color:#5d6b7a;margin:4px 0 0}
+  li{margin:4px 0}
+  footer{margin-top:40px;color:#5d6b7a;font-size:14px;border-top:1px solid #dfe6ee;padding-top:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>BudgetConnect</h1>
+  <p class="tag">A personal budgeting tool for one person.</p>
+</header>
+
+<h2>What it is</h2>
+<p>BudgetConnect is a private, single-user application. Its only user is the person who built it. It reads that person's own bank, credit card and loan transactions and balances through Plaid and puts them into a spreadsheet on that person's computer for household budgeting.</p>
+<ul>
+  <li><strong>Single user.</strong> There are no other users, no sign-ups and no accounts to create.</li>
+  <li><strong>Local only.</strong> All data is stored on one personal computer with full-disk encryption. There is no server and no cloud database.</li>
+  <li><strong>Shares nothing.</strong> No data is sold, shared or sent to anyone other than Plaid, which provides the bank connection.</li>
+  <li><strong>Read-only.</strong> The application never moves money, makes payments or starts transfers.</li>
+</ul>
+
+<h2>Privacy policy</h2>
+<p><strong>Data collected.</strong> Transactions (date, description, amount), account balances, account names, account types and the last four digits of account numbers, for accounts the user connects.</p>
+<p><strong>How it is used.</strong> Only to build the user's own budget spreadsheet and monthly summaries.</p>
+<p><strong>Where it is stored.</strong> Only on the user's personal computer, which has full-disk encryption and requires biometric or PIN sign-in. Connection credentials are kept in local files that are never published or shared.</p>
+<p><strong>Sharing.</strong> None. Plaid Inc. acts as the data processor that connects to financial institutions, under the <a href="https://plaid.com/legal/#end-user-privacy-policy">Plaid End User Privacy Policy</a>. No other party receives any data.</p>
+<p><strong>Consent.</strong> The user is the only data subject and authorizes each connection on Plaid's consent screen.</p>
+<p><strong>Retention and deletion.</strong> Data stays on the encrypted computer until the user deletes the local files and removes each connection in the Plaid dashboard.</p>
+
+<h2>Contact</h2>
+<p>Questions about this application: open an issue in <a id="issues" href="https://github.com/">this page's GitHub repository</a>.</p>
+
+<footer>Effective December 13, 2026.</footer>
+
+<script>
+  // On GitHub Pages this page lives at <user>.github.io/budget-connect/, so the repository is github.com/<user>/budget-connect.
+  (function () {
+    var host = location.hostname, path = location.pathname.split('/').filter(Boolean);
+    if (/\.github\.io$/.test(host) && path.length) {
+      document.getElementById('issues').href = 'https://github.com/' + host.split('.')[0] + '/' + path[0] + '/issues';
+    }
+  })();
+</script>
+</body>
+</html>
